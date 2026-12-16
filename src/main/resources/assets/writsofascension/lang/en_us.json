@@ -1,0 +1,13 @@
+{
+  "itemGroup.writsofascension": "Example Mod Tab",
+  "block.writsofascension.example_block": "Example Block",
+  "item.writsofascension.example_item": "Example Item",
+
+  "writsofascension.configuration.title": "writs_of_ascension Configs",
+  "writsofascension.configuration.section.writsofascension.common.toml": "writs_of_ascension Configs",
+  "writsofascension.configuration.section.writsofascension.common.toml.title": "writs_of_ascension Configs",
+  "writsofascension.configuration.items": "Item List",
+  "writsofascension.configuration.logDirtBlock": "Log Dirt Block",
+  "writsofascension.configuration.magicNumberIntroduction": "Magic Number Text",
+  "writsofascension.configuration.magicNumber": "Magic Number"
+}
