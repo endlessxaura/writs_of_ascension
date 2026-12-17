@@ -5,9 +5,7 @@ import java.util.concurrent.CompletableFuture;
 import com.endlessxaura.writsofascension.WritsOfAscension;
 import com.endlessxaura.writsofascension.items.Writs;
 
-import net.minecraft.core.HolderLookup;
 import net.minecraft.core.HolderLookup.Provider;
-import net.minecraft.data.DataGenerator;
 import net.minecraft.data.PackOutput;
 import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.SubscribeEvent;

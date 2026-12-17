@@ -5,6 +5,12 @@
       "value": {
         "burn_time": 100
       }
+    },
+    "writs_of_ascension:writ_of_ascension": {
+      "replace": true,
+      "value": {
+        "burn_time": 100
+      }
     }
   }
 }

@@ -4,12 +4,10 @@ import com.endlessxaura.writsofascension.WritsOfAscension;
 import com.endlessxaura.writsofascension.items.Writs;
 
 import net.minecraft.data.PackOutput;
-import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.common.data.LanguageProvider;
 import net.neoforged.neoforge.data.event.GatherDataEvent;
-import net.neoforged.neoforge.registries.DeferredItem;
 
 @EventBusSubscriber(modid = WritsOfAscension.MOD_ID)
 public class WoALanguageProvider extends LanguageProvider {
@@ -20,9 +18,8 @@ public class WoALanguageProvider extends LanguageProvider {
 
     @Override
     protected void addTranslations() {
-        for (DeferredItem<Item> writ : Writs.AllWrits) {
-            add(writ.get(), "Writ of Apprenticeship");
-        }
+        add(Writs.WritOfApprenticeship.get(), "Writ of Apprenticeship");
+        add(Writs.WritOfAscension.get(), "§tWrit of Ascension");
     }
 
     @SubscribeEvent
