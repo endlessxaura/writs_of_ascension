@@ -1,5 +1,6 @@
 package com.endlessxaura.writsofascension.data;
 
+import com.endlessxaura.writsofascension.items.MiscItems;
 import com.endlessxaura.writsofascension.items.Writs;
 
 import net.minecraft.data.PackOutput;
@@ -20,5 +21,6 @@ public class WoALanguageProvider extends LanguageProvider {
         add(Writs.WritOfDivinity.get(), "Writ of Divinity");
         add(Writs.WritOfEnder.get(), "Writ of Ender");
         add(Writs.WritOfUnreality.get(), "Writ of Unreality");
+        add(MiscItems.DraughtOfOblivion.get(), "Draught of Oblivion");
     }
 }

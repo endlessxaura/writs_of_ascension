@@ -17,11 +17,11 @@ There are six writs. You don't need to use them all and they can be enabled or d
 
 ## The Draught of Oblivion
 
-This consumable is crafted at a brewing station by using wheat on a potion of poison base. When consumed, it gives naseau for 10 seconds and removes all unlocked skill trees. It does not refund the experience by default.
+This consumable is crafted with a bucket of water, wheat, fermented spider eye, and rotten flesh. When consumed, it gives naseau for 10 seconds and removes all unlocked skill categories from this mod. It does not refund the experience by default.
 
 ## Skill Trees
 
-This mod does not include skill trees. Those must come from outside of this mod. However, it does include some configurations that interact with those skill trees. It searches a new file in each category called `writs.json`. This file appears as follows:
+This mod does not include skill categories. Those must come from outside of this mod. However, it does include some configurations that interact with those skill categories. It searches a new file in each category called `writs.json`. This file appears as follows:
 
 ```
 {

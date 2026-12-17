@@ -1,5 +1,6 @@
 package com.endlessxaura.writsofascension.data;
 
+import com.endlessxaura.writsofascension.items.MiscItems;
 import com.endlessxaura.writsofascension.items.Writs;
 
 import net.minecraft.data.PackOutput;
@@ -18,5 +19,6 @@ public class WoAItemModelProvider extends ItemModelProvider {
         for (DeferredItem<Item> writ : Writs.AllWrits) {
             basicItem(writ.getId());
         }
+        basicItem(MiscItems.DraughtOfOblivion.getId());
     }
 }

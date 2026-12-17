@@ -2,6 +2,7 @@ package com.endlessxaura.writsofascension.data;
 
 import java.util.concurrent.CompletableFuture;
 
+import com.endlessxaura.writsofascension.items.MiscItems;
 import com.endlessxaura.writsofascension.items.Writs;
 
 import net.minecraft.core.HolderLookup.Provider;
@@ -40,5 +41,16 @@ public class WoARecipeProvider extends RecipeProvider {
         buildWrit(output, Writs.WritOfDivinity, Items.GLOWSTONE_DUST);
         buildWrit(output, Writs.WritOfEnder, Items.ENDER_PEARL);
         buildWrit(output, Writs.WritOfUnreality, Items.CHORUS_FRUIT);
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, MiscItems.DraughtOfOblivion)
+            .requires(Items.WATER_BUCKET)
+            .requires(Items.FERMENTED_SPIDER_EYE)
+            .requires(Items.WHEAT)
+            .requires(Items.ROTTEN_FLESH)
+            .unlockedBy("has_bucket", has(Items.WATER_BUCKET))
+            .unlockedBy("has_fermented_spider_eye", has(Items.FERMENTED_SPIDER_EYE))
+            .unlockedBy("has_wheat", has(Items.WHEAT))
+            .unlockedBy("has_rotten_flesh", has(Items.ROTTEN_FLESH))
+            .save(output);
     }
 }

@@ -6,7 +6,8 @@ import com.endlessxaura.writsofascension.data.WoAItemModelProvider;
 import com.endlessxaura.writsofascension.data.WoALanguageProvider;
 import com.endlessxaura.writsofascension.data.WoAMapDataProvider;
 import com.endlessxaura.writsofascension.data.WoARecipeProvider;
-import com.endlessxaura.writsofascension.items.Writs;   // This will give a warning, but it
+import com.endlessxaura.writsofascension.items.MiscItems;
+import com.endlessxaura.writsofascension.items.Writs;
 
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.DataGenerator;
@@ -34,6 +35,7 @@ public class WritsOfAscension {
 
     public WritsOfAscension(IEventBus modEventBus, ModContainer modContainer) {
         Writs.load(ITEMS);
+        MiscItems.load(ITEMS);
         ITEMS.register(modEventBus);
     }
 
@@ -43,6 +45,9 @@ public class WritsOfAscension {
             for (DeferredItem<Item> writ : Writs.AllWrits) {
                 event.accept(writ.get());
             }
+        }
+        if (event.getTabKey() == CreativeModeTabs.FOOD_AND_DRINKS) {
+            event.accept(MiscItems.DraughtOfOblivion);
         }
     }
 
