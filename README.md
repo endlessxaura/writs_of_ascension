@@ -13,7 +13,7 @@ There are six writs. You don't need to use them all and they can be enabled or d
 | Perdition      | Blaze Rod   |
 | Divinity       | Glowstone   |
 | Ender          | Ender Pearl |
-| Cosmos         | End Rod     |
+| Unreality      | End Rod     |
 
 ## The Draught of Oblivion
 
