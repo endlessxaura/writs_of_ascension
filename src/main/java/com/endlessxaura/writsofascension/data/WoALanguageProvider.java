@@ -1,13 +1,9 @@
 package com.endlessxaura.writsofascension.data;
 
-import com.endlessxaura.writsofascension.WritsOfAscension;
 import com.endlessxaura.writsofascension.items.Writs;
 
 import net.minecraft.data.PackOutput;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.common.data.LanguageProvider;
-import net.neoforged.neoforge.data.event.GatherDataEvent;
 
 public class WoALanguageProvider extends LanguageProvider {
 

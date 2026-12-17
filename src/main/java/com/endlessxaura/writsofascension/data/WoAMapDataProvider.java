@@ -2,7 +2,6 @@ package com.endlessxaura.writsofascension.data;
 
 import java.util.concurrent.CompletableFuture;
 
-import com.endlessxaura.writsofascension.WritsOfAscension;
 import com.endlessxaura.writsofascension.items.Writs;
 
 import net.minecraft.core.HolderLookup.Provider;
