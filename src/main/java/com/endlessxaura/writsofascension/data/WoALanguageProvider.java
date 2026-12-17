@@ -23,6 +23,7 @@ public class WoALanguageProvider extends LanguageProvider {
         add(Writs.WritOfInvention.get(), "Writ of Invention");
         add(Writs.WritOfPerdition.get(), "Writ of Perdition");
         add(Writs.WritOfDivinity.get(), "Writ of Divinity");
+        add(Writs.WritOfEnder.get(), "Writ of Ender");
     }
 
     @SubscribeEvent
