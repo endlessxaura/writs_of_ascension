@@ -4,27 +4,27 @@ This Minecraft mod adds craftable writs that unlock categories within Pufferfish
 
 ## Items
 
-There are six writs and a consumable within this mod. You don't need to use them all and they can be enabled or disabled from the config.
+There are six writs and a consumable within this mod. You don't need to use them all and they can be enabled or disabled from the config. All writs are crafted with paper, a stick and one other ingredient, depending on the writ.
 
 ### The Writ of Apprenticeship
 
-This writ is the simplest of them, requiring just a paper and charcoal. The writ of apprenticeship is intended to be used on a mob to activate its effects, but it can be used on any target or none at all if configured appropriately.
+This writ is the simplest of them, requiring just charcoal. The writ of apprenticeship is intended to be used on a mob to activate its effects, but it can be used on any target or none at all if configured appropriately.
 
 ### The Writ of Ascension
 
-This writ is for mastery, requiring paper and lapis lazuli. The writ of ascension is a separate item meant to lock skill trees further into the progression of Minecraft.
+This writ is for mastery, requiring lapis lazuli. The writ of ascension is a separate item meant to lock skill trees further into the progression of Minecraft.
 
 ### The Writ of Infernus
 
-This writ is for nether-bound skill trees, requiring paper and a blaze rod. The writ of infernus necessarily limits the skill tree to post-nether progression.
+This writ is for nether-bound skill trees, requiring a blaze rod. The writ of infernus necessarily limits the skill tree to post-nether progression.
 
 ### The Writ of Divinity
 
-This writ is for nether-bound skill trees without the occult/evil flare, requiring paper and glowstone dust. The writ of divinity, like the writ of infernus, makes the skill tree later in progression, although some naturally generating structures will contain glowstone as a short-cut.
+This writ is for nether-bound skill trees without the occult/evil flare, requiring glowstone dust. The writ of divinity, like the writ of infernus, makes the skill tree later in progression, although some naturally generating structures will contain glowstone as a short-cut.
 
 ### The Writ of Ender
 
-This writ is harder to obtain, but still possible within the overworld. It requires a paper and an end pearl. Particularly skills players might obtain it early.
+This writ is harder to obtain, but still possible within the overworld. It requires an end pearl. Particularly skills players might obtain it early.
 
 ### The Writ of the Cosmos
 

@@ -1,0 +1,10 @@
+{
+  "values": {
+    "writs_of_ascension:writ_of_apprenticeship": {
+      "replace": true,
+      "value": {
+        "burn_time": 100
+      }
+    }
+  }
+}
