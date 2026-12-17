@@ -17,6 +17,12 @@
       "value": {
         "burn_time": 100
       }
+    },
+    "writs_of_ascension:writ_of_perdition": {
+      "replace": true,
+      "value": {
+        "burn_time": 100
+      }
     }
   }
 }

@@ -10,6 +10,7 @@ public class Writs {
     public static DeferredItem<Item> WritOfApprenticeship;
     public static DeferredItem<Item> WritOfAscension;
     public static DeferredItem<Item> WritOfInvention;
+    public static DeferredItem<Item> WritOfPerdition;
 
     public static List<DeferredItem<Item>> AllWrits; 
 
@@ -21,10 +22,12 @@ public class Writs {
         WritOfApprenticeship = registry.registerSimpleItem("writ_of_apprenticeship");
         WritOfAscension = registry.registerSimpleItem("writ_of_ascension");
         WritOfInvention = registry.registerSimpleItem("writ_of_invention");
+        WritOfPerdition = registry.registerSimpleItem("writ_of_perdition");
         AllWrits = List.of(
             WritOfApprenticeship,
             WritOfAscension,
-            WritOfInvention
+            WritOfInvention,
+            WritOfPerdition
         );
     }
 }
