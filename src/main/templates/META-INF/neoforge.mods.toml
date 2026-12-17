@@ -88,7 +88,7 @@ Adds craftable writs to Minecraft. These writs are used to unlock categories in 
 
 [[dependencies.${mod_id}]]
     modId = "puffish_attributes"
-    type="required"
+    type="optional"
     versionRange = "[${pufferfish_attributes_version},)"
     ordering="NONE"
     side="BOTH"
