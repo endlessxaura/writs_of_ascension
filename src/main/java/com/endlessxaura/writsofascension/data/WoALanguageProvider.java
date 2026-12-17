@@ -19,7 +19,8 @@ public class WoALanguageProvider extends LanguageProvider {
     @Override
     protected void addTranslations() {
         add(Writs.WritOfApprenticeship.get(), "Writ of Apprenticeship");
-        add(Writs.WritOfAscension.get(), "§tWrit of Ascension");
+        add(Writs.WritOfAscension.get(), "Writ of Ascension");
+        add(Writs.WritOfInvention.get(), "Writ of Invention");
     }
 
     @SubscribeEvent

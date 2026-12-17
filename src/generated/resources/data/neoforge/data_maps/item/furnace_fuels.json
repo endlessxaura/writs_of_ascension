@@ -11,6 +11,12 @@
       "value": {
         "burn_time": 100
       }
+    },
+    "writs_of_ascension:writ_of_invention": {
+      "replace": true,
+      "value": {
+        "burn_time": 100
+      }
     }
   }
 }

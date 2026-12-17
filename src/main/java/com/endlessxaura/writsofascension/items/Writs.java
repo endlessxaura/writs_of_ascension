@@ -9,6 +9,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 public class Writs {
     public static DeferredItem<Item> WritOfApprenticeship;
     public static DeferredItem<Item> WritOfAscension;
+    public static DeferredItem<Item> WritOfInvention;
 
     public static List<DeferredItem<Item>> AllWrits; 
 
@@ -19,9 +20,11 @@ public class Writs {
     public static void loadWrits(DeferredRegister.Items registry) {
         WritOfApprenticeship = registry.registerSimpleItem("writ_of_apprenticeship");
         WritOfAscension = registry.registerSimpleItem("writ_of_ascension");
+        WritOfInvention = registry.registerSimpleItem("writ_of_invention");
         AllWrits = List.of(
             WritOfApprenticeship,
-            WritOfAscension
+            WritOfAscension,
+            WritOfInvention
         );
     }
 }
