@@ -28,13 +28,15 @@ public class Writs {
         WritOfPerdition = registry.registerSimpleItem("writ_of_perdition");
         WritOfDivinity = registry.registerSimpleItem("writ_of_divinity");
         WritOfEnder = registry.registerSimpleItem("writ_of_ender");
+        WritOfUnreality = registry.registerSimpleItem("writ_of_unreality");
         AllWrits = List.of(
             WritOfApprenticeship,
             WritOfAscension,
             WritOfInvention,
             WritOfPerdition,
             WritOfDivinity,
-            WritOfEnder
+            WritOfEnder,
+            WritOfUnreality
         );
     }
 }
