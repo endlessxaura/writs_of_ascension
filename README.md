@@ -2,41 +2,26 @@
 
 This Minecraft mod adds craftable writs that unlock categories within Pufferfish's Skills. This allows you to create custom classes that are triggered by interaction with the world. The writs are very customizable to work within your Minecraft modpack's themes and world.
 
-## Items
+## Writs
+There are six writs. You don't need to use them all and they can be enabled or disabled from the config. All writs are crafted with paper, a stick and one other ingredient, depending on the writ. The ingredient serves to lock the related skill category into a certain point of progression and may be used to theme certain modpacks. For example, the writ of invention may be more appropriate for a technical skill category than a writ of ascension.
 
-There are six writs and a consumable within this mod. You don't need to use them all and they can be enabled or disabled from the config.
+| Writ Type      | Ingredient   |
+| -------------- | ------------ | 
+| Apprenticeship | Charcoal     |
+| Ascension      | Lapis        |
+| Invention      | Redstone     |
+| Perdition      | Blaze Rod    |
+| Divinity       | Glowstone    |
+| Ender          | Ender Pearl  |
+| Unreality      | Chorus Fruit |
 
-### The Writ of Apprenticeship
+## The Draught of Oblivion
 
-This writ is the simplest of them, requiring just a paper and charcoal. The writ of apprenticeship is intended to be used on a mob to activate its effects, but it can be used on any target or none at all if configured appropriately.
-
-### The Writ of Ascension
-
-This writ is for mastery, requiring paper and lapis lazuli. The writ of ascension is a separate item meant to lock skill trees further into the progression of Minecraft.
-
-### The Writ of Infernus
-
-This writ is for nether-bound skill trees, requiring paper and a blaze rod. The writ of infernus necessarily limits the skill tree to post-nether progression.
-
-### The Writ of Divinity
-
-This writ is for nether-bound skill trees without the occult/evil flare, requiring paper and glowstone dust. The writ of divinity, like the writ of infernus, makes the skill tree later in progression, although some naturally generating structures will contain glowstone as a short-cut.
-
-### The Writ of Ender
-
-This writ is harder to obtain, but still possible within the overworld. It requires a paper and an end pearl. Particularly skills players might obtain it early.
-
-### The Writ of the Cosmos
-
-This writ is for the arcane heights of power, requiring paper and an end rod. This writ is meant to be used at endgame, to lock out the  most powerful abilities.
-
-### The Draught of Oblivion
-
-This consumable is crafted at a brewing station by using wheat on a potion of poison base. When consumed, it gives naseau for 10 seconds and removes all unlocked skill trees. It does not refund the experience by default.
+This consumable is crafted with a bucket of water, wheat, fermented spider eye, and rotten flesh. When consumed, it gives naseau for 10 seconds and removes all unlocked skill categories from this mod. It does not refund the experience by default.
 
 ## Skill Trees
 
-This mod does not include skill trees. Those must come from outside of this mod. However, it does include some configurations that interact with those skill trees. It searches a new file in each category called `writs.json`. This file appears as follows:
+This mod does not include skill categories. Those must come from outside of this mod. However, it does include some configurations that interact with those skill categories. It searches a new file in each category called `writs.json`. This file appears as follows:
 
 ```
 {

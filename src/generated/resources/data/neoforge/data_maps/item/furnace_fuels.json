@@ -1,0 +1,46 @@
+{
+  "values": {
+    "writs_of_ascension:writ_of_apprenticeship": {
+      "replace": true,
+      "value": {
+        "burn_time": 100
+      }
+    },
+    "writs_of_ascension:writ_of_ascension": {
+      "replace": true,
+      "value": {
+        "burn_time": 100
+      }
+    },
+    "writs_of_ascension:writ_of_divinity": {
+      "replace": true,
+      "value": {
+        "burn_time": 100
+      }
+    },
+    "writs_of_ascension:writ_of_ender": {
+      "replace": true,
+      "value": {
+        "burn_time": 100
+      }
+    },
+    "writs_of_ascension:writ_of_invention": {
+      "replace": true,
+      "value": {
+        "burn_time": 100
+      }
+    },
+    "writs_of_ascension:writ_of_perdition": {
+      "replace": true,
+      "value": {
+        "burn_time": 100
+      }
+    },
+    "writs_of_ascension:writ_of_unreality": {
+      "replace": true,
+      "value": {
+        "burn_time": 100
+      }
+    }
+  }
+}
