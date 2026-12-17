@@ -5,6 +5,7 @@ import java.util.concurrent.CompletableFuture;
 import com.endlessxaura.writsofascension.data.WoAItemModelProvider;
 import com.endlessxaura.writsofascension.data.WoALanguageProvider;
 import com.endlessxaura.writsofascension.data.WoAMapDataProvider;
+import com.endlessxaura.writsofascension.data.WoARecipeProvider;
 import com.endlessxaura.writsofascension.items.Writs;   // This will give a warning, but it
 
 import net.minecraft.core.HolderLookup;
@@ -55,7 +56,8 @@ public class WritsOfAscension {
         DataProvider[] providers = new DataProvider[] {
             new WoALanguageProvider(packOutput, MOD_ID, "en_us"),
             new WoAMapDataProvider(packOutput, lookupProvider),
-            new WoAItemModelProvider(packOutput, MOD_ID, existingFileHelper)
+            new WoAItemModelProvider(packOutput, MOD_ID, existingFileHelper),
+            new WoARecipeProvider(packOutput, lookupProvider)
         };
 
         for (DataProvider provider : providers) {

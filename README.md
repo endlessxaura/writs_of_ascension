@@ -5,15 +5,15 @@ This Minecraft mod adds craftable writs that unlock categories within Pufferfish
 ## Writs
 There are six writs. You don't need to use them all and they can be enabled or disabled from the config. All writs are crafted with paper, a stick and one other ingredient, depending on the writ. The ingredient serves to lock the related skill category into a certain point of progression and may be used to theme certain modpacks. For example, the writ of invention may be more appropriate for a technical skill category than a writ of ascension.
 
-| Writ Type      | Ingredient  |
-| -------------- | ----------- | 
-| Apprenticeship | Charcoal    |
-| Ascension      | Lapis       |
-| Invention      | Redstone    |
-| Perdition      | Blaze Rod   |
-| Divinity       | Glowstone   |
-| Ender          | Ender Pearl |
-| Unreality      | End Rod     |
+| Writ Type      | Ingredient   |
+| -------------- | ------------ | 
+| Apprenticeship | Charcoal     |
+| Ascension      | Lapis        |
+| Invention      | Redstone     |
+| Perdition      | Blaze Rod    |
+| Divinity       | Glowstone    |
+| Ender          | Ender Pearl  |
+| Unreality      | Chorus Fruit |
 
 ## The Draught of Oblivion
 
