@@ -38,6 +38,11 @@ repositories {
 
     // JEI
     maven { url = "https://maven.blamejared.com/"}
+
+    // Pufferfish's Skills
+    maven {
+		url = uri("https://maven.puffish.net")
+	}
 }
 
 base {
@@ -129,33 +134,23 @@ configurations {
 dependencies {
     localRuntime "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"
 
-    // Example mod dependency using a mod jar from ./libs with a flat dir repository
-    // This maps to ./libs/coolmod-${mc_version}-${coolmod_version}.jar
-    // The group id is ignored when searching -- in this case, it is "blank"
-    // implementation "blank:coolmod-${mc_version}:${coolmod_version}"
-
-    // Example mod dependency using a file as dependency
-    // implementation files("libs/coolmod-${mc_version}-${coolmod_version}.jar")
-
-    // Example project dependency using a sister or child project:
-    // implementation project(":myproject")
-
-    // For more info:
-    // http://www.gradle.org/docs/current/userguide/artifact_dependencies_tutorial.html
-    // http://www.gradle.org/docs/current/userguide/dependency_management.html
+    implementation "net.puffish:skillsmod:${pufferfish_skills_version}+${minecraft_version_base}:neoforge"
+	implementation "net.puffish:attributesmod:${pufferfish_attributes_version}+${minecraft_version_base}:neoforge"
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.
 // A missing property will result in an error. Properties are expanded using ${} Groovy notation.
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
     var replaceProperties = [
-            minecraft_version      : minecraft_version,
-            minecraft_version_range: minecraft_version_range,
-            neo_version            : neo_version,
-            mod_id                 : mod_id,
-            mod_name               : mod_name,
-            mod_license            : mod_license,
-            mod_version            : mod_version,
+            minecraft_version             : minecraft_version,
+            minecraft_version_range       : minecraft_version_range,
+            neo_version                   : neo_version,
+            mod_id                        : mod_id,
+            mod_name                      : mod_name,
+            mod_license                   : mod_license,
+            mod_version                   : mod_version,
+            pufferfish_skills_version     : pufferfish_skills_version,
+            pufferfish_attributes_version : pufferfish_attributes_version
     ]
     inputs.properties replaceProperties
     expand replaceProperties
