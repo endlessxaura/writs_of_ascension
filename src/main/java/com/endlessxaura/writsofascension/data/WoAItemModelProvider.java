@@ -12,7 +12,6 @@ import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import net.neoforged.neoforge.data.event.GatherDataEvent;
 import net.neoforged.neoforge.registries.DeferredItem;
 
-@EventBusSubscriber(modid = WritsOfAscension.MOD_ID)
 public class WoAItemModelProvider extends ItemModelProvider {
     public WoAItemModelProvider(PackOutput output, String modid, ExistingFileHelper existingFileHelper) {
         super(output, modid, existingFileHelper);
@@ -23,17 +22,5 @@ public class WoAItemModelProvider extends ItemModelProvider {
         for (DeferredItem<Item> writ : Writs.AllWrits) {
             basicItem(writ.getId());
         }
-    }
-
-    @SubscribeEvent
-    public static void gatherData(GatherDataEvent event) {
-        event.getGenerator().addProvider(
-            event.includeServer(),
-            new WoAItemModelProvider(
-                event.getGenerator().getPackOutput(), 
-                WritsOfAscension.MOD_ID, 
-                event.getExistingFileHelper()
-            )
-        );
     }
 }

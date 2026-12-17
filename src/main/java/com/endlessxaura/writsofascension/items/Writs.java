@@ -21,7 +21,7 @@ public class Writs {
         Loads all of the writs into the item registry
         @param registry: The registry to load the writs into
     */
-    public static void loadWrits(DeferredRegister.Items registry) {
+    public static void load(DeferredRegister.Items registry) {
         WritOfApprenticeship = registry.registerSimpleItem("writ_of_apprenticeship");
         WritOfAscension = registry.registerSimpleItem("writ_of_ascension");
         WritOfInvention = registry.registerSimpleItem("writ_of_invention");

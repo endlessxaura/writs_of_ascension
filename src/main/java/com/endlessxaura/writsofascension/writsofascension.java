@@ -1,7 +1,16 @@
 package com.endlessxaura.writsofascension;
 
+import java.util.concurrent.CompletableFuture;
+
+import com.endlessxaura.writsofascension.data.WoAItemModelProvider;
+import com.endlessxaura.writsofascension.data.WoALanguageProvider;
+import com.endlessxaura.writsofascension.data.WoAMapDataProvider;
 import com.endlessxaura.writsofascension.items.Writs;   // This will give a warning, but it
 
+import net.minecraft.core.HolderLookup;
+import net.minecraft.data.DataGenerator;
+import net.minecraft.data.DataProvider;
+import net.minecraft.data.PackOutput;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.IEventBus;
@@ -10,6 +19,8 @@ import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
+import net.neoforged.neoforge.common.data.ExistingFileHelper;
+import net.neoforged.neoforge.data.event.GatherDataEvent;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -22,13 +33,8 @@ public class WritsOfAscension {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(MOD_ID);
 
     public WritsOfAscension(IEventBus modEventBus, ModContainer modContainer) {
-        modEventBus.addListener(this::commonSetup);
-        Writs.loadWrits(ITEMS);
+        Writs.load(ITEMS);
         ITEMS.register(modEventBus);
-    }
-
-    private void commonSetup(FMLCommonSetupEvent event) {
-        // Some common setup code
     }
 
     @SubscribeEvent
@@ -37,6 +43,24 @@ public class WritsOfAscension {
             for (DeferredItem<Item> writ : Writs.AllWrits) {
                 event.accept(writ.get());
             }
+        }
+    }
+
+    @SubscribeEvent
+    public static void gatherData(GatherDataEvent event) {
+        DataGenerator generator = event.getGenerator();
+        PackOutput packOutput = generator.getPackOutput();
+        CompletableFuture<HolderLookup.Provider> lookupProvider = event.getLookupProvider();
+        ExistingFileHelper existingFileHelper = event.getExistingFileHelper();
+
+        DataProvider[] providers = new DataProvider[] {
+            new WoALanguageProvider(packOutput, MOD_ID, "en_us"),
+            new WoAMapDataProvider(packOutput, lookupProvider),
+            new WoAItemModelProvider(packOutput, MOD_ID, existingFileHelper)
+        };
+
+        for (DataProvider provider : providers) {
+            generator.addProvider(event.includeServer(), provider);
         }
     }
 }
