@@ -1,0 +1,12 @@
+{
+  "replace": true,
+  "values": [
+    "writs_of_ascension:writ_of_apprenticeship",
+    "writs_of_ascension:writ_of_ascension",
+    "writs_of_ascension:writ_of_invention",
+    "writs_of_ascension:writ_of_perdition",
+    "writs_of_ascension:writ_of_divinity",
+    "writs_of_ascension:writ_of_ender",
+    "writs_of_ascension:writ_of_unreality"
+  ]
+}

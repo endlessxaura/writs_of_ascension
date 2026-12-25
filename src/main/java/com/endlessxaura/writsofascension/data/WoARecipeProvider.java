@@ -3,6 +3,7 @@ package com.endlessxaura.writsofascension.data;
 import java.util.concurrent.CompletableFuture;
 
 import com.endlessxaura.writsofascension.items.MiscItems;
+import com.endlessxaura.writsofascension.items.Writ;
 import com.endlessxaura.writsofascension.items.Writs;
 
 import net.minecraft.core.HolderLookup.Provider;
@@ -21,7 +22,7 @@ public class WoARecipeProvider extends RecipeProvider {
         super(output, registries);
     }
 
-    private void buildWrit(RecipeOutput output, DeferredItem<Item> writ, Item material) {
+    private void buildWrit(RecipeOutput output, DeferredItem<Writ> writ, Item material) {
         ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, writ)
             .requires(Items.STICK)
             .requires(Items.PAPER)
