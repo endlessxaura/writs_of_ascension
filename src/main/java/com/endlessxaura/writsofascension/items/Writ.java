@@ -13,7 +13,6 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
-import net.puffish.skillsmod.SkillsMod;
 import net.puffish.skillsmod.api.Category;
 import net.puffish.skillsmod.api.SkillsAPI;
 
@@ -25,7 +24,6 @@ public class Writ extends Item {
 
     @Override
     public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand usedHand) {
-        WritsOfAscension.LOGGER.info("fooey");
         return super.use(level, player, usedHand);
     }
     
@@ -34,9 +32,7 @@ public class Writ extends Item {
         String targetId = BuiltInRegistries.ENTITY_TYPE
             .getKey(interactionTarget.getType())
             .toString();
-        WritsOfAscension.LOGGER.info("writ interacted with " + targetId);
         if (!player.level().isClientSide && player instanceof ServerPlayer) {
-            WritsOfAscension.LOGGER.info("Got a server player");
             if (targetId.equals("minecraft:villager")) {
                 ResourceLocation categoryId = ResourceLocation.parse("prestigious_professions:warrior");
                 Category category = SkillsAPI.getCategory(categoryId).orElseThrow();
@@ -46,7 +42,6 @@ public class Writ extends Item {
                 return super.interactLivingEntity(stack, player, interactionTarget, usedHand);
             }
         } else {
-            WritsOfAscension.LOGGER.info("Called client side");
             return InteractionResult.sidedSuccess(player.level().isClientSide);
         }
     }

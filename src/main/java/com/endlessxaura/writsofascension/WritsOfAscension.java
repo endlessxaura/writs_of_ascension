@@ -13,13 +13,15 @@ import com.endlessxaura.writsofascension.data.WoAItemTagProvider;
 import com.endlessxaura.writsofascension.items.MiscItems;
 import com.endlessxaura.writsofascension.items.Writ;
 import com.endlessxaura.writsofascension.items.Writs;
+import com.endlessxaura.writsofascension.mobeffects.WoAMobEffects;
 import com.mojang.logging.LogUtils;
 
 import net.minecraft.core.HolderLookup;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.DataGenerator;
 import net.minecraft.data.DataProvider;
 import net.minecraft.data.PackOutput;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -38,13 +40,15 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 public class WritsOfAscension {
     public static final String MOD_ID = "writs_of_ascension";
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(MOD_ID);
+    public static final DeferredRegister<MobEffect> MOB_EFFECTS = DeferredRegister.create(BuiltInRegistries.MOB_EFFECT, MOD_ID);
     public static final Logger LOGGER = LogUtils.getLogger();
 
     public WritsOfAscension(IEventBus modEventBus, ModContainer modContainer) {
+        WoAMobEffects.load(MOB_EFFECTS);
         Writs.load(ITEMS);
         MiscItems.load(ITEMS);
+        MOB_EFFECTS.register(modEventBus);
         ITEMS.register(modEventBus);
-        LOGGER.info("hi!!!");
     }
 
     @SubscribeEvent
